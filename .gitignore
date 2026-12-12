@@ -1,3 +1,88 @@
-.venv/
+# ---------------------------------------------------------------- Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-wheel-metadata/
+
+# ------------------------------------------------------ Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ------------------------------------------------------ Cache e testes
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+
+# ---------------------------------------------------------------- Flask
+instance/
+.webassets-cache
+
+# ------------------------------------------------- Segredos / config local
+.env
+.env.*
+!.env.example
+
+# ------------------------------------------- Logs e arquivos de execução
+*.log
+logs/
+*.pid
+*.sqlite3
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------------------------------------------- Saídas do app
+downloads/
+*.part
+
+# ------------------------------------------------------------- Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+.spyderproject
+.spyproject
+.ropeproject
+.history/
+
+# --------------------------------------------------- Sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.directory
+$RECYCLE.BIN/
